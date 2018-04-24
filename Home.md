@@ -1,7 +1,7 @@
 # Welcome to the pam_panic wiki!
 
 ## TODO
-Wiki.
+- Wiki.
 
 
 ## Contact 
