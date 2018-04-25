@@ -1,5 +1,3 @@
-# Configuration
-
 ## What pam_panic flags exist?
 
 ### Authentication type flags
