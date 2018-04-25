@@ -1,5 +1,3 @@
-# Welcome to the pam_panic wiki!
-
 ## What is pam_panic?
 pam_panic is a library which expands the common Linux authentication module [Linux-PAM](http://www.linux-pam.org/) by a panic function. 
 
