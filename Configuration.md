@@ -22,7 +22,8 @@
 
 ## Partition UUID?!
 You can determine the partition UUID through `ls -l /dev/disk/by-partuuid/`. This is the device directory where pam_panic is going to look for the partition UUID.
-Note, your devices you are using for the `auth=<Partition UUID>` and `reject=<Partition UUID>` flags must formated with a GUID Partition Table (GPT).
+
+Note: Your devices you are using for the `auth=<Partition UUID>` and `reject=<Partition UUID>` flags must be formated with a GUID Partition Table (GPT).
 
 
 ## Configuration examples
