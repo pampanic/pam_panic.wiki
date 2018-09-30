@@ -79,7 +79,7 @@ msgstr ""
   "This man page has been revised by Jordy Dickinson E<lt>jordy."
   "dickinson@icloud.comE<gt>."
   ```
-  Put your own name and mail address into the msgstr, with a sentence like `This man page has been translated by Name <mail@address.tld>`.
+  Put your own name and mail address into the msgstr, with a sentence like `This man page has been translated by Name <mail@address.tld>` (translated of course).
 
 
 ### Integration of the man pages
