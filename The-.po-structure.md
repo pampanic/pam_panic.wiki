@@ -1,5 +1,3 @@
-# The .po structure
-
 ## Header
 The .po file has a header which contains information about the project, of you as a new translator and some character set information. Except for you complementing your name into the "Last-Translator" field, you don't need to do anything about it.
 
