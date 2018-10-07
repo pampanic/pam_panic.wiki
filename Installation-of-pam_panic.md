@@ -1,5 +1,5 @@
 ## Arch Linux
-There's a rolling AUR package called `pam_panic-git`.
+There's a rolling AUR package called `pam_panic-git` and for tagged versions called `pam_panic`.
 
 ## Ubuntu
 There's a [PPA](https://launchpad.net/~bandie/+archive/ubuntu/pampanic).
