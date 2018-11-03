@@ -94,6 +94,7 @@ Are you new to .po files? You might want to read about [The .po structure](https
 The `.desktop` file is the link and icon for Desktop Environments.
 You can find the desktop file here:
 `src/pam_panic_config/applications/pampanic-config.desktop`
+The structure of the .desktop file will be understandable to you; nothing hard. 
 The program behind the desktop file is not translatable yet.
 
 # Send a pull request
