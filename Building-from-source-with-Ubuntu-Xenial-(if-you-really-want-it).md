@@ -1,6 +1,6 @@
-I tried to port pam_panic to Ubuntu Xenial but I failed because of the very old packages of gnupg, scdaemon and overall the signing and smartcard stuff. Also pushing things to launchpad didn't recognise the sources and built empty packages which is indeed unfortunate.
+I tried to port pam_panic to Ubuntu Xenial but I failed because of the very old packages of gnupg, scdaemon and overall the signing with smartcard. Also pushing things to launchpad didn't recognise the sources and it built empty packages which is indeed unfortunate.
 
-So here is a
+So...
 
 ## Build it yourself ##
 
