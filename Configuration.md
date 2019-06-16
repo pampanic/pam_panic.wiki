@@ -1,3 +1,7 @@
+# Doing it automatically
+Just run `sudo pam_panic_config`.
+
+# Doing it manually
 ## What pam_panic flags exist?
 
 ### Authentication type flags
